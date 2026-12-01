@@ -109,6 +109,20 @@ dd:last-child { margin-bottom: 0; }
 .legal h1 { margin-block: 1.5rem 2rem; }
 .legal h2 { font-size: 1.3rem; margin: 2rem 0 1rem; }
 /* v2 */
+.sello { display: flex; align-items: center; gap: 1rem; margin: 1rem 0; color: var(--tinta); }
+.sello strong { font-size: clamp(5rem, 11vw, 8.5rem); line-height: .85; color: var(--accion); font-weight: 800; text-shadow: .3rem .3rem 0 var(--naranja); }
+.sello span { font-size: clamp(1.05rem, 2vw, 1.4rem); line-height: 1.35; }
+.sello b { display: block; font-size: 1.15em; }
+.portada .sello + h1 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.condiciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }
+.condiciones article { background: #fff; border-radius: 1.25rem; padding: 1.5rem; border-top: .4rem solid var(--naranja); box-shadow: 0 .4rem 1.5rem rgb(38 59 59 / .08); }
+.condiciones p { color: var(--suave); font-size: .95rem; }
+.oscura { background: var(--accion); color: #fff; }
+.oscura .etiqueta { color: var(--sol); }
+.oscura p + p { margin-top: 1rem; }
+.oscura .boton { background: #fff; border-color: #fff; color: var(--tinta); }
+.oscura img { width: 100%; border-radius: 1.5rem; }
+.explica { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.5rem; }
 .cabecera .ancho { gap: 1.25rem; }
 .cabecera nav { gap: 1.1rem; font-size: .9rem; }
 .cabecera nav a[aria-current], .cabecera nav a.activa { color: var(--accion); font-weight: 700; box-shadow: 0 .2rem 0 var(--naranja); }

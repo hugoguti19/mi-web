@@ -1,0 +1,95 @@
+:root {
+  --fondo: #faf9f6;
+  --texto: #1c2321;
+  --suave: #5c6864;
+  --acento: #0f6b5c;
+  --tarjeta: #ffffff;
+  --borde: #e3e1da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #121715;
+    --texto: #eef1ef;
+    --suave: #a7b3ae;
+    --acento: #5cc9b3;
+    --tarjeta: #1a211f;
+    --borde: #2b3532;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--acento); }
+
+.cabecera, main, .pie {
+  width: min(68rem, 100% - 3rem);
+  margin-inline: auto;
+}
+
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.marca { font-weight: 700; color: var(--texto); text-decoration: none; }
+
+nav { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+nav a { color: var(--suave); text-decoration: none; }
+nav a:hover { color: var(--acento); }
+
+.portada { padding: 6rem 0; max-width: 44rem; }
+
+.etiqueta { color: var(--acento); font-weight: 600; }
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.1;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.entrada { font-size: 1.2rem; color: var(--suave); margin-bottom: 2rem; }
+
+.boton {
+  display: inline-block;
+  background: var(--acento);
+  color: var(--fondo);
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bloque { padding: 3.5rem 0; border-top: 1px solid var(--borde); }
+
+h2 { font-size: 1.75rem; margin-bottom: 1.25rem; }
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.25rem;
+}
+
+.tarjeta {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.tarjeta p { color: var(--suave); }
+
+.pie { padding: 2rem 0; border-top: 1px solid var(--borde); color: var(--suave); }

@@ -4,182 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Atelén · Nutrición, fisioterapia y psicología en Zaragoza</title>
-  <meta name="description" content="Centro de nutrición y salud en Zaragoza: nutrición y dietética, fisioterapia, radiofrecuencia, psicología infantojuvenil y ejercicio terapéutico.">
+  <title>Atelén · Nutricionista en Zaragoza: digestivo y pérdida de peso</title>
+  <meta name="description" content="Nutrición especializada en patologías digestivas y pérdida de peso en Zaragoza, con 11 años de experiencia. En el centro, también fisioterapia y psicología.">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="ancho">
-      <a class="marca" href="#contenido"><img src="img/logo-color.png" width="600" height="313" alt="Atelén, nutrición y salud"></a>
-      <nav aria-label="Principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#equipo">Equipo</a>
-        <a href="#tarifas">Tarifas</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-      <a class="boton cita" href="https://wa.me/34680181002">Pedir cita</a>
+      <a class="marca" href="index.html"><img src="img/logo-color.png" width="600" height="313" alt="Atelén, nutrición y salud"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="menu" hidden>Menú</button>
+      <nav id="menu" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="quienes-somos.html">Quiénes somos</a><a href="equipo.html">Equipo</a><a href="servicios.html">Servicios</a><a href="empresas.html">Empresas y residencias</a><a href="tarifas.html">Tarifas</a><a href="contacto.html">Contacto</a></nav>
+      <a class="boton cita" href="https://wa.me/34680181002?text=Hola%2C%20quiero%20pedir%20cita.">Pedir cita</a>
     </div>
   </header>
+  <script>
+    (function () {
+      var b = document.querySelector('.menu'), h = document.querySelector('.cabecera');
+      document.documentElement.classList.add('js'); b.hidden = false;
+      b.addEventListener('click', function () { b.setAttribute('aria-expanded', h.classList.toggle('abierta')); });
+    })();
+  </script>
 
   <main id="contenido">
-    <section class="portada">
-      <div class="ancho dos">
-        <div>
-          <p class="etiqueta">Centro de nutrición y salud en Zaragoza</p>
-          <h1>Cuidamos de ti, en equipo</h1>
-          <p class="entrada">Nutricionistas, fisioterapeutas y psicólogas trabajando de forma conjunta para acompañarte.</p>
-          <p class="acciones">
-            <a class="boton" href="https://wa.me/34680181002">Escríbenos por WhatsApp</a>
-            <a class="boton claro" href="tel:+34680181002">Llamar al 680 181 002</a>
-          </p>
-        </div>
-        <img class="foto-portada" src="img/portada.webp" width="1500" height="1000" alt="Profesional de Atelén sonriendo con fresas y cerezas en las manos">
+    <section class="portada"><div class="ancho dos">
+      <div>
+        <p class="etiqueta">Centro de nutrición y salud en Zaragoza</p>
+        <h1>Nutrición especializada en salud digestiva y pérdida de peso</h1>
+        <p class="entrada">11 años de experiencia en nutrición, desde 2015. Y en el mismo centro, fisioterapia y psicología.</p>
+        <p class="acciones">
+          <a class="boton" href="https://wa.me/34680181002?text=Hola%2C%20quiero%20pedir%20cita.">Pedir cita por WhatsApp</a>
+          <a class="boton claro" href="servicios.html">Ver servicios</a>
+        </p>
+      </div>
+      <img src="img/portada.webp" width="1500" height="1000" alt="Profesional de Atelén sonriendo con fruta en las manos" class="foto-portada">
+    </div></section>
+    <section class="ancho destacados" aria-label="Lo que nos distingue">
+      <a href="quienes-somos.html"><strong>11 años</strong><span>de experiencia en nutrición, desde 2015</span></a>
+      <a href="nutricion.html#digestivo"><strong>Digestivo</strong><span>Crohn, SII, trastornos funcionales digestivos y SIBO</span></a>
+      <a href="nutricion.html#peso"><strong>Pérdida de peso</strong><span>también con acompañamiento en tratamientos GLP-1</span></a>
+    </section>
+    <section class="bloque ancho">
+      <h2>En qué podemos ayudarte</h2>
+      <div class="rejilla tres">
+        <article class="tarjeta"><img src="img/nutricion.webp" width="1100" height="733" alt="Consulta de nutrición" loading="lazy"><div><h3><a href="nutricion.html">Nutrición</a></h3><p>Patologías digestivas, pérdida de peso y nutrición deportiva.</p></div></article>
+        <article class="tarjeta"><img src="img/fisio-rodilla.webp" width="1100" height="733" alt="Tratamiento de fisioterapia en la rodilla" loading="lazy"><div><h3><a href="fisioterapia.html">Fisioterapia</a></h3><p>Fisioterapia general y deportiva, radiofrecuencia y ejercicio terapéutico.</p></div></article>
+        <article class="tarjeta"><img src="img/psicologia.webp" width="1100" height="733" alt="Sesión de psicología" loading="lazy"><div><h3><a href="psicologia.html">Psicología</a></h3><p>Acompañamiento a niños, niñas y adolescentes, junto a sus familias.</p></div></article>
       </div>
     </section>
-
-    <section id="servicios" class="bloque ancho">
-      <h2>Servicios</h2>
-      <div class="rejilla">
-        <article class="tarjeta">
-          <img src="img/nutricion.webp" width="1100" height="733" loading="lazy" alt="Consulta de nutrición en el centro">
-          <div><h3>Sobrepeso y obesidad</h3>
-          <p>Acompañamiento para perder peso, coaching nutricional y dietoterapia para colesterol, hipertensión, diabetes, gota o enfermedad renal.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/digestivo.webp" width="1100" height="733" loading="lazy" alt="Manos sujetando un tarro con cereales y semillas">
-          <div><h3>Patologías digestivas</h3>
-          <p>Tratamiento nutricional de problemas de esófago, estómago e intestino, alergias y otros trastornos digestivos, con menús adaptados.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/deportiva.webp" width="1100" height="733" loading="lazy" alt="Profesional mostrando un bote de suplemento deportivo">
-          <div><h3>Nutrición deportiva</h3>
-          <p>Pautas para entrenamientos, competiciones y oposiciones: intercambios, suplementación, hidratación y ajustes del menú.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/fisioterapia.webp" width="1100" height="733" loading="lazy" alt="Tratamiento de terapia manual en el hombro">
-          <div><h3>Fisioterapia general y deportiva</h3>
-          <p>Terapia manual, punción seca, drenaje linfático, liberación miofascial, vendajes y electroterapia. Prevención y recuperación de lesiones deportivas.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/radiofrecuencia.webp" width="1100" height="733" loading="lazy" alt="Aplicación de radiofrecuencia en la espalda">
-          <div><h3>Radiofrecuencia (tecarterapia)</h3>
-          <p>Diatermia profunda que estimula la circulación y la temperatura de los tejidos, aplicada en fisioterapia, deporte y fisioestética.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/psicologia.webp" width="1100" height="733" loading="lazy" alt="Sesión de psicología en una sala luminosa">
-          <div><h3>Psicología infantojuvenil</h3>
-          <p>Terapia individual, atención a la neurodivergencia, estimulación musical, arteterapia y grupos de interacción, en coordinación con la familia.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/ejercicio.webp" width="1100" height="733" loading="lazy" alt="Fisioterapeuta trabajando la pierna de una paciente en camilla">
-          <div><h3>Ejercicios terapéuticos</h3>
-          <p>Ejercicio planificado y supervisado para recuperar movilidad y fuerza, reducir el dolor y corregir posturas.</p></div>
-        </article>
-        <article class="tarjeta">
-          <img src="img/empresas.webp" width="1100" height="733" loading="lazy" alt="Material preparado para un taller de alimentación">
-          <div><h3>Empresas y centros</h3>
-          <p>Talleres de salud y elaboración de menús para comedores escolares, residencias y empresas.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="equipo" class="franja">
-      <div class="bloque ancho">
-        <h2>Nuestro equipo</h2>
-        <p class="intro">Nuestra historia en el barrio viene de los años 90, cuando este local era la Pescadería Elisa. Hoy es un espacio dedicado a tu salud.</p>
-        <div class="equipo">
-          <article>
-            <h3>Miriam Crespo</h3>
-            <p class="cargo">Directora técnica · Dietista-nutricionista<br>Colegiada n.º ARA00188</p>
-            <p>Diplomada en Nutrición Humana y Dietética y licenciada en Ciencia y Tecnología de los Alimentos por la Universidad de Zaragoza. En consulta desde 2015.</p>
-          </article>
-          <article>
-            <h3>Deborah Niño Barboza</h3>
-            <p class="cargo">Fisioterapeuta<br>Colegiada n.º 2840</p>
-            <p>Ejerce desde 2012 en fisioterapia deportiva, geriátrica, respiratoria, estética y neuromusculoesquelética, además de hidroterapia.</p>
-          </article>
-          <article>
-            <h3>Marta Casero</h3>
-            <p class="cargo">Psicóloga de infancia y adolescencia<br>Colegiada n.º A03255</p>
-            <p>Máster en Psicología General Sanitaria. Se centra en la intervención familiar, la neurodivergencia y las terapias creativas.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="bloque ancho" aria-labelledby="t-centro">
-      <h2 id="t-centro">El centro</h2>
-      <div class="galeria">
-        <img src="img/centro-consulta.webp" width="1100" height="733" loading="lazy" alt="Despacho de consulta de Atelén">
-        <img src="img/centro-sala.webp" width="1100" height="733" loading="lazy" alt="Instrumento musical usado en las sesiones">
-        <img src="img/centro-detalle.webp" width="1100" height="733" loading="lazy" alt="Carpeta de Atelén sobre la mesa de consulta">
-        <img src="img/centro-cuadros.webp" width="1100" height="733" loading="lazy" alt="Láminas decorativas en una pared del centro">
-      </div>
-    </section>
-
-    <section id="tarifas" class="bloque ancho">
-      <h2>Tarifas</h2>
-      <div class="tarifas">
-        <table>
-          <caption>Nutrición y dietética</caption>
-          <tbody>
-            <tr><th scope="row">Primera consulta</th><td>50 €</td></tr>
-            <tr><th scope="row">Seguimiento (45 min)</th><td>35 €</td></tr>
-            <tr><th scope="row">Familias o parejas: primera consulta (2 h)</th><td>70 €</td></tr>
-            <tr><th scope="row">Familias o parejas: seguimiento (1 h 15 min)</th><td>45 €</td></tr>
-          </tbody>
-        </table>
-        <table>
-          <caption>Digestivo y deporte</caption>
-          <tbody>
-            <tr><th scope="row">Patologías digestivas: primera consulta</th><td>70 €</td></tr>
-            <tr><th scope="row">Patologías digestivas: seguimiento</th><td>45 €</td></tr>
-            <tr><th scope="row">Nutrición deportiva: primera consulta y materiales</th><td>70 €</td></tr>
-            <tr><th scope="row">Nutrición deportiva: seguimiento</th><td>45 €</td></tr>
-          </tbody>
-        </table>
-        <table>
-          <caption>Fisioterapia y psicología</caption>
-          <tbody>
-            <tr><th scope="row">Fisioterapia general o deportiva</th><td>40 €</td></tr>
-            <tr><th scope="row">Psicología infantojuvenil</th><td>50 €</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="nota">Para radiofrecuencia, ejercicios terapéuticos y servicios a empresas, consúltanos.</p>
-    </section>
-
-    <section id="contacto" class="contacto">
-      <div class="bloque ancho dos">
-        <div>
-          <h2>Pide tu cita</h2>
-          <p>Llámanos, escríbenos o ven a vernos.</p>
-          <p class="acciones">
-            <a class="boton" href="https://wa.me/34680181002">WhatsApp</a>
-            <a class="boton claro" href="tel:+34680181002">Llamar</a>
-          </p>
-        </div>
-        <dl>
-          <dt>Teléfono y WhatsApp</dt><dd><a href="tel:+34680181002">680 181 002</a></dd>
-          <dt>Correo</dt><dd><a href="mailto:info@atelen.com">info@atelen.com</a></dd>
-          <dt>Dirección</dt><dd>C/ Monreal, 38 · 50002 Zaragoza<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Monreal+38+50002+Zaragoza">Ver en Google Maps</a></dd>
-        </dl>
-      </div>
-    </section>
+    <section class="franja"><div class="bloque ancho">
+      <h2>Empresas y residencias</h2>
+      <p class="intro">Damos charlas a empresas y prestamos servicios de nutrición a residencias.</p>
+      <p><a class="boton claro" href="empresas.html">Saber más</a></p>
+    </div></section>
+    <section class="llamada"><div class="ancho">
+      <div><h2>¿Pedimos tu cita?</h2><p>Escríbenos por WhatsApp y buscamos el mejor momento para ti.</p></div>
+      <a class="boton" href="https://wa.me/34680181002?text=Hola%2C%20quiero%20pedir%20cita.">Pedir cita por WhatsApp</a>
+    </div></section>
   </main>
 
   <footer class="pie">
     <div class="ancho">
       <img src="img/logo-blanco.png" width="600" height="313" loading="lazy" alt="Atelén">
+      <p class="mapa"><a href="index.html">Inicio</a><a href="quienes-somos.html">Quiénes somos</a><a href="equipo.html">Equipo</a><a href="servicios.html">Servicios</a><a href="empresas.html">Empresas y residencias</a><a href="tarifas.html">Tarifas</a><a href="contacto.html">Contacto</a><a href="nutricion.html">Nutrición</a><a href="fisioterapia.html">Fisioterapia</a><a href="psicologia.html">Psicología</a><a href="aviso-legal.html">Aviso legal</a></p>
       <p>
         <a href="https://www.instagram.com/atelennutricionysalud/">Instagram</a>
         <a href="https://www.facebook.com/atelensaludynutricion/">Facebook</a>
         <a href="https://www.youtube.com/@atelen2063">YouTube</a>
-        <a href="aviso-legal.html">Aviso legal</a>
       </p>
     </div>
   </footer>

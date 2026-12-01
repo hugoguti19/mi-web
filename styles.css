@@ -228,3 +228,14 @@ dd:last-child { margin-bottom: 0; }
   .portada h1, h1 { font-size: 1.75rem; }
   .pie .ancho { grid-template-columns: 1fr; }
 }
+
+/* Reseñas */
+.resenas { padding-top: 0; }
+.valor { color: var(--suave); margin: -.5rem 0 2rem; }
+.valor strong { color: var(--tinta); font-size: 1.4rem; }
+.citas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.25rem; }
+.citas figure { border-radius: var(--radio); padding: 1.75rem; background: var(--nube); display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; }
+.citas figure:nth-child(1) { background: var(--rosa-claro); }
+.citas figure:nth-child(3) { background: var(--sol-claro); }
+.citas blockquote p { font-size: .98rem; }
+.citas figcaption { font-weight: 700; }

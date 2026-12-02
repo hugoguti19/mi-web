@@ -266,3 +266,20 @@ dd:last-child { margin-bottom: 0; }
 .clientes { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .75rem; margin-top: 1.25rem; }
 .clientes a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 4.5rem; padding: .75rem 1rem; background: #fff; border: 1px solid var(--agua-claro); border-radius: 1rem; font-weight: 600; color: var(--tinta); text-decoration: none; }
 .clientes a:hover, .clientes a:focus-visible { border-color: var(--accion); color: var(--accion); }
+
+/* Cita online */
+.form-cita { display: grid; gap: 1rem; margin: 1.5rem 0; max-width: 32rem; }
+.form-cita label, .form-cita .etiqueta { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
+.form-cita input:not([type=checkbox]), .form-cita select { font: inherit; padding: .75rem 1rem; border: 1px solid var(--accion); border-radius: .75rem; background: #fff; color: var(--tinta); }
+.form-cita :focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; }
+.horas { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .35rem; }
+.horas button { font: inherit; font-weight: 600; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--accion); background: #fff; color: var(--accion); cursor: pointer; }
+.horas button[aria-pressed=true] { background: var(--accion); color: #fff; }
+.form-cita .acepto { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; font-size: .88rem; }
+.trampa { position: absolute; left: -9999px; }
+.form-cita.cargando { opacity: .6; }
+.form-cita button[type=submit] { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.form-cita button:disabled { opacity: .6; }
+.cita-msg:empty { display: none; }
+.cita-msg.ok { color: var(--accion); font-weight: 600; }
+.cita-msg.error { color: #a02525; font-weight: 600; }

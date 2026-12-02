@@ -261,3 +261,8 @@ dd:last-child { margin-bottom: 0; }
 .cursos li { padding-block: .75rem; border-top: 1px solid var(--agua-claro); }
 .cursos strong { display: block; font-weight: 600; }
 .cursos li span { color: var(--suave); font-size: .9rem; }
+
+/* Clientes */
+.clientes { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .75rem; margin-top: 1.25rem; }
+.clientes a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 4.5rem; padding: .75rem 1rem; background: #fff; border: 1px solid var(--agua-claro); border-radius: 1rem; font-weight: 600; color: var(--tinta); text-decoration: none; }
+.clientes a:hover, .clientes a:focus-visible { border-color: var(--accion); color: var(--accion); }

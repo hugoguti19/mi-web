@@ -245,3 +245,19 @@ dd:last-child { margin-bottom: 0; }
 .retrato img, .retrato.sin-foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 1.25rem; }
 .retrato.sin-foto { display: grid; place-items: center; background: linear-gradient(var(--agua), var(--agua)) no-repeat; font-size: 4rem; font-weight: 700; color: var(--accion); letter-spacing: -.02em; }
 .pasos li h3 { font-size: 1.05rem; }
+
+/* Formación */
+.banda h3.subtit { margin-top: 2.5rem; }
+.academica { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; margin-top: 1rem; }
+.academica article { background: #fff; border-radius: 1.25rem; padding: 1.5rem; }
+.academica h3 { font-size: 1.1rem; }
+.banda details { background: #fff; border-radius: 1.25rem; margin-top: 1rem; padding: 0 1.5rem; }
+.banda summary { cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; font-weight: 700; list-style: none; }
+.banda summary::-webkit-details-marker { display: none; }
+.banda summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--accion); }
+.banda details[open] summary::after { content: "–"; }
+.banda summary span { margin-left: auto; font-weight: 400; font-size: .85rem; color: var(--suave); align-self: center; }
+.cursos { list-style: none; padding-bottom: 1rem; }
+.cursos li { padding-block: .75rem; border-top: 1px solid var(--agua-claro); }
+.cursos strong { display: block; font-weight: 600; }
+.cursos li span { color: var(--suave); font-size: .9rem; }

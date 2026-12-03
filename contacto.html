@@ -35,7 +35,19 @@
       <span class="franjas" aria-hidden="true"><i></i><i></i><i></i></span>
     </div></section>
     <section class="bloque ancho contacto">
-      <div><h2 id="cita">Cita previa</h2><p>La forma más rápida de pedir cita es por WhatsApp.</p>
+      <div><h2 id="cita">Cita previa</h2><p>Reserva tu cita online o escríbenos por WhatsApp.</p>
+      <form id="form-cita" class="form-cita" data-url="https://script.google.com/macros/s/AKfycbzvJyQhX3tRi7gQlXPMIkbMv-sBn9HeX51tvrmfzjTFlxjGfZ2kmiseKVbY3R6dga4/exec" novalidate>
+        <label>Servicio<select name="servicio" required><option>Nutrición</option><option>Fisioterapia</option><option>Psicología infanto-juvenil</option></select></label>
+        <label>Día<select name="fecha" required><option value="">Elige un día</option></select></label>
+        <div><span class="etiqueta" id="et-horas">Hora (cada cita dura 90 minutos)</span><div id="horas" class="horas" role="group" aria-labelledby="et-horas"></div></div>
+        <label>Nombre y apellidos<input name="nombre" autocomplete="name" required maxlength="80"></label>
+        <label>Correo electrónico<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" required maxlength="25"></label>
+        <input name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="acepto"><input name="acepta" type="checkbox" required><span>Acepto el tratamiento de mis datos para gestionar la cita (<a href="aviso-legal.html">más información</a>).</span></label>
+        <button class="boton" type="submit">Reservar cita</button>
+        <p id="cita-msg" class="cita-msg" role="status" aria-live="polite"></p>
+      </form>
 
         <p class="acciones"><a class="boton" href="https://wa.me/34680181002?text=Hola%2C%20quiero%20pedir%20cita.">Pedir cita por WhatsApp</a><a class="enlace" href="tel:+34680181002">Llamar</a></p></div>
       <dl>
@@ -45,6 +57,7 @@
         <dt>Dirección</dt><dd>C/ Monreal, 38 · 50002 Zaragoza<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Monreal+38+50002+Zaragoza">Ver en Google Maps</a></dd>
       </dl>
     </section>
+    <script src="cita.js?v=1"></script>
   </main>
 
   <footer class="pie">

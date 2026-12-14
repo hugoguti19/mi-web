@@ -283,3 +283,9 @@ dd:last-child { margin-bottom: 0; }
 .cita-msg:empty { display: none; }
 .cita-msg.ok { color: var(--accion); font-weight: 600; }
 .cita-msg.error { color: #a02525; font-weight: 600; }
+
+/* Textos legales */
+.legal ul { list-style: disc; padding-left: 1.25rem; margin: .75rem 0 1rem; }
+.legal li { margin-block: .4rem; }
+.legal p { margin-block: .75rem; }
+.pie .legal-pie a { margin-inline: .25rem; }

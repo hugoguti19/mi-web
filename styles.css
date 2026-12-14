@@ -277,7 +277,7 @@ dd:last-child { margin-bottom: 0; }
 .horas button[aria-pressed=true] { background: var(--accion); color: #fff; }
 .form-cita .acepto { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; font-size: .88rem; }
 .trampa { position: absolute; left: -9999px; }
-.form-cita.cargando { opacity: .6; }
+.form-cita.cargando { opacity: 1; }
 .form-cita button[type=submit] { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
 .form-cita button:disabled { opacity: .6; }
 .cita-msg:empty { display: none; }
